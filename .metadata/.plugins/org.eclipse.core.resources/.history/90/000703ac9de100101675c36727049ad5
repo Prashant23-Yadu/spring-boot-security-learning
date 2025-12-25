@@ -1,0 +1,5 @@
+package com.qsp.auth.demo.entity;
+
+public class User {
+
+}
